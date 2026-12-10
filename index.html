@@ -470,7 +470,7 @@ body:not(.empty) main{flex:1 1 auto;min-height:0;overflow:auto;padding:36px 16px
 .toast{bottom:calc(var(--dh,100px) + 16px)}
 @media(max-width:1000px){.pop{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){.deck{overflow-x:hidden;max-height:44vh}.pop{padding:12px 14px!important}}
-@media print{body{display:block!important;height:auto!important;overflow:visible!important}main{overflow:visible!important;padding:0!important}}
+@media print{html,body{margin:0!important;padding:0!important}body,body:not(.empty){display:block!important;height:auto!important;overflow:visible!important}main,body:not(.empty) main{overflow:visible!important;padding:0!important;margin:0!important}#pages .pg{height:calc(var(--ph) - .4mm)!important}}
 </style>
 <style>
 .pad.cyc{color:var(--ink)!important;border-bottom:1px solid var(--ink)!important;min-width:44px}
